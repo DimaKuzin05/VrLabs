@@ -21,3 +21,4 @@
 14. `Кейс_14_полигональный_бюджет.py`
 15. `Кейс_15_motion_to_photon.py`
 # VrLabs
+<img width="452" height="294" alt="image" src="https://github.com/user-attachments/assets/b39314e9-c035-49aa-b652-f4f597575e7c" />
